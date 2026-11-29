@@ -452,3 +452,7 @@ p{ text-wrap:pretty }
 .partner-directory-card h3{font:clamp(1.45rem,2.5vw,2rem)/1.12 var(--serif);color:var(--green);margin:0 0 .75rem}
 .partner-directory-card p{color:#535d55;line-height:1.65;margin:0}
 @media(max-width:760px){.partner-directory-grid{grid-template-columns:1fr}.partner-directory{padding-block:3.25rem}.partner-directory-heading{margin-bottom:1.5rem}}
+
+
+/* Keep the help page easy to find in the main and mobile menus */
+.site-header nav a[href$="pomagaj.html"],.mobile-nav-panel a[href$="pomagaj.html"]{color:var(--green);font-weight:850;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:.35em}
