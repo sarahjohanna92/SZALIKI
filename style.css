@@ -408,6 +408,7 @@ p{ text-wrap:pretty }
 
 /* Final mobile containment: keep localized hero actions and image grids inside the viewport. */
 @media(max-width:560px){
+  .wrap{width:calc(100% - 32px);max-width:500px;margin-inline:auto}
   .hero{width:100%;min-width:0;grid-template-columns:minmax(0,1fr)}
   .hero>div{width:100%;min-width:0;grid-template-columns:minmax(0,1fr) minmax(0,8.5rem)}
   .hero h1{min-width:0;max-width:100%;overflow-wrap:normal}
