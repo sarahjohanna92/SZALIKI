@@ -421,3 +421,4 @@ p{ text-wrap:pretty }
   .photo-mosaic{width:100%;min-width:0;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
   .photo-mosaic img{min-width:0;width:100%;max-width:100%}
 }
+@media(min-width:761px){.contact-layout.contact-layout-single{grid-template-columns:minmax(0,680px)}}
