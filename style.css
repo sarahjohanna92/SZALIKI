@@ -404,3 +404,18 @@ p{ text-wrap:pretty }
   .photo-mosaic{width:100%;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
   .photo-mosaic img{min-width:0}
 }
+
+
+/* Final mobile containment: keep localized hero actions and image grids inside the viewport. */
+@media(max-width:560px){
+  .hero{width:100%;min-width:0;grid-template-columns:minmax(0,1fr)}
+  .hero>div{width:100%;min-width:0;grid-template-columns:minmax(0,1fr) minmax(0,8.5rem)}
+  .hero h1{min-width:0;max-width:100%;overflow-wrap:normal}
+  .hero .actions{min-width:0;max-width:100%}
+  .hero .actions .button{width:100%;max-width:8.5rem;white-space:normal;overflow-wrap:anywhere}
+  .hero .lead{min-width:0;max-width:100%;overflow-wrap:anywhere}
+  .hero-photo{width:100%;min-width:0}
+  .intro-grid{width:100%;min-width:0}
+  .photo-mosaic{width:100%;min-width:0;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
+  .photo-mosaic img{min-width:0;width:100%;max-width:100%}
+}
